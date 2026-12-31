@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e9dfcc">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Спорный папоротник">
+<meta property="og:description" content="Абсенту, от Яхьи.">
+<title>Спорный папоротник</title>
+<link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+<main class="letter">
+  <div class="ornament" aria-hidden="true">❦</div>
+  <header>
+    <p class="dedication">Абсенту</p>
+    <h1 class="visually-hidden">Спорный папоротник</h1>
+    <div class="rule" aria-hidden="true"><span>✧</span></div>
+  </header>
+  <div class="garden" id="garden">
+    <button class="plant" id="plant" aria-label="Коснуться папоротника" type="button">
+      <img src="fern.webp" alt="Пышный папоротник в терракотовом горшочке с красными мухоморами" draggable="false">
+      <svg class="web" viewBox="0 0 360 480" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke="#f8f2d6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+          <path class="spoke" pathLength="1" d="M259 173L194 96 M259 173L258 75 M259 173L321 105 M259 173L340 170 M259 173L318 220 M259 173L264 237 M259 173L210 229 M259 173L192 173"/>
+          <path class="ring" pathLength="1" d="M243 154 Q250 158 259 150 Q268 157 275 156 Q277 166 280 172 Q275 179 274 184 Q265 183 260 190 Q251 185 247 186 Q248 178 242 173Z"/>
+          <path class="ring" pathLength="1" d="M226 135 Q242 143 259 125 Q276 143 290 139 Q293 156 300 172 Q291 190 288 198 Q271 196 261 207 Q244 198 235 201 Q235 182 225 173Z"/>
+          <path class="ring" pathLength="1" d="M210 115 Q238 131 259 101 Q288 128 305 122 Q307 149 320 171 Q308 198 303 209 Q280 208 263 223 Q237 209 222 215 Q222 187 208 173Z"/>
+          <path class="ring" pathLength="1" d="M194 96 Q230 119 258 75 Q294 112 321 105 Q326 144 340 170 Q325 203 318 220 Q290 218 264 237 Q235 220 210 229 Q213 190 192 173Z"/>
+        </g>
+      </svg>
+      <div class="thread" aria-hidden="true"></div>
+      <div class="spider" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none">
+          <g stroke="#2b281f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <g class="legs l"><path d="M28 31 16 17 6 20 M26 35 13 27 3 35 M26 40 12 42 5 53 M28 44 21 55 15 57"/></g>
+            <g class="legs r"><path d="M36 31 48 17 58 20 M38 35 51 27 61 35 M38 40 52 42 59 53 M36 44 43 55 49 57"/></g>
+          </g>
+          <ellipse cx="32" cy="40" rx="10" ry="12" fill="#393528" stroke="#17180f" stroke-width="1"/>
+          <ellipse cx="32" cy="29" rx="7" ry="7" fill="#302b20" stroke="#17180f" stroke-width="1"/>
+          <path d="M29 34 Q33 31 35 36" stroke="#74654b" stroke-width="1.1" opacity=".8"/>
+          <circle cx="29" cy="25" r="1" fill="#c6a575"/><circle cx="35" cy="25" r="1" fill="#c6a575"/>
+        </svg>
+      </div>
+    </button>
+    <button class="mushroom mushroom-left" type="button" aria-label="Левый мухомор" data-reply="спасибо вам за вас~"></button>
+    <button class="mushroom mushroom-tall" type="button" aria-label="Большой правый мухомор" data-reply="люблю тебя, дорогой~"></button>
+    <button class="mushroom mushroom-small" type="button" aria-label="Маленький правый мухомор" data-reply="ну выыыы~"></button>
+    <div class="message-area" id="message-area" data-place="top-left" aria-live="polite" aria-atomic="true"><div class="message" id="message" hidden></div></div>
+    <div id="sparks" aria-hidden="true"></div>
+  </div>
+  <p class="hint" id="hint">Коснитесь папоротника</p>
+  <footer><span aria-hidden="true">❧</span> с любовью, ваше солнце <span aria-hidden="true">❧</span></footer>
+</main>
+<script src="script.js?v=7"></script>
+</body>
+</html>
