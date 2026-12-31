@@ -121,7 +121,7 @@ function touch() {
   replay(plant,'touched');
   showMessage(nextPhrase());
   scheduleIdle();
-  if(first) hint.textContent='Ну нет же… коснитесь ещё раз!';
+  if(first) hint.textContent='ну нет же… коснитесь ещё раз!';
   else if(index===3) hint.textContent='этот спор не имеет конца~';
   for(let i=0;i<5;i++){
     const spark=document.createElement('span');
